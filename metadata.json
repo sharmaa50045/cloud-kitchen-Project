@@ -1,0 +1,6 @@
+{
+  "name": "Cloud Kitchen Storefront",
+  "description": "Mobile-first cloud kitchen website with menu browsing, veg/non-veg filters, WhatsApp ordering cart, Swiggy & Zomato links, and bilingual English/Hinglish support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
